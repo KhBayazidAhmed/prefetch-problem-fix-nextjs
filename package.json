@@ -3,7 +3,15 @@
   "version": "1.0.0",
   "description": "A demonstration of intelligent link prefetching strategies in Next.js with network-aware, priority-based, and configurable prefetching",
   "private": false,
-  "keywords": ["nextjs", "prefetch", "performance", "react", "optimization", "network-aware", "typescript"],
+  "keywords": [
+    "nextjs",
+    "prefetch",
+    "performance",
+    "react",
+    "optimization",
+    "network-aware",
+    "typescript"
+  ],
   "author": "Kh Bayazid Ahmed",
   "license": "MIT",
   "repository": {
@@ -20,7 +28,7 @@
   "dependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "next": "15.3.2"
+    "next": "15.3.8"
   },
   "devDependencies": {
     "typescript": "^5",
